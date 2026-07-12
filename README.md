@@ -1,24 +1,20 @@
-# README
+# RestaurantBooking
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A dynamic, full-stack restaurant reservation and table management web application designed to streamline client bookings and administrative seating operations.
 
-Things you may want to cover:
+## 🛠️ Tech Stack & Architecture
+* **Backend Framework:** Ruby on Rails (MVC Architecture)
+* **Database & ORM:** SQLite3 / ActiveRecord Migrations
+* **Frontend UI Layout:** Responsive HTML5, CSS3, Bootstrap wrappers
+* **Core Mechanisms:** Active relational integrity validations, automated table capacity routing, and error handling logs.
 
-* Ruby version
+## 🚀 Getting Started & Installation
 
-* System dependencies
+### Prerequisites
+Ensure you have **Ruby** and **Rails** installed locally.
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+### Setup Instructions
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/SHREYASHREEN/RestaurantBooking.git](https://github.com/SHREYASHREEN/RestaurantBooking.git)
+   cd RestaurantBooking
